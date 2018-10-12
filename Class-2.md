@@ -8,6 +8,9 @@ ec2-34-204-79-82.compute-1.amazonaws.com
 webkey123.pem
 Default User is: ec2-user
 
+- Maven Integration  
+- Junit Realtime test reporter  
+- Cobertura
 
 sudo yum -y install java-1.8.0-openjdk.x86_64
    61  sudo yum -y remove java-1.7.0-openjdk
